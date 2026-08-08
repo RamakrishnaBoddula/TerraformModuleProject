@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Sensitive Terraform variables
+terraform.tfvars
+*.tfvars
+*.tfvars.json
+
+# Terraform lock file
+# Keep this file in Git for reproducible provider versions
+# .terraform.lock.hcl
+
+# OS files
+.DS_Store
+
+# Vim
+*.swp
+*.swo
